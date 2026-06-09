@@ -1,0 +1,14 @@
+[project]
+name = "llm-zoomcamp-code"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "requests",
+    "minsearch",
+    "openai",
+    "jupyter",
+    "python-dotenv",
+    "gitsource",
+    "toyaikit",
+    "sqlitesearch",
+]
